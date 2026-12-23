@@ -1,3 +1,7 @@
+# 1.9.1
+
+- Update implementation of *LabbcatAdmin.uninstallSerialization* to reflect API updates.
+
 # 1.9.0
 
 - New LabbcatEdit functions:
